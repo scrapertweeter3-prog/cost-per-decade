@@ -53,14 +53,13 @@ def break_even_year(price_durable, life_durable, price_cheap, life_cheap,
     the durable is cheaper up front, None if the cheap stack never catches
     up inside the horizon.
     """
-    horizon = int(horizon_years)
     durable_spend = price_durable
     cheap_spend = price_cheap
     if cheap_spend >= durable_spend:
         return 0
     durable_next = life_durable
     cheap_next = life_cheap
-    for year in range(1, horizon):
+    for year in range(1, math.ceil(horizon_years)):
         if year >= durable_next:
             durable_spend += price_durable
             durable_next += life_durable
