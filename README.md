@@ -52,6 +52,8 @@ Verdict: premium never recoups by year 5: cheap wins by $810
 Exit code 1 when the cheap option wins at your horizon, so a script can
 gate the purchase. `--json` for machine output.
 
+Omit `--uses-year` or pass `--uses-year 0` to skip the cost-per-use estimate.
+
 ## Honest limits
 
 Lifespans are your estimate, not a measurement: the tool does exact math

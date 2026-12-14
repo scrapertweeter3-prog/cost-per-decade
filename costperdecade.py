@@ -91,7 +91,7 @@ def main():
                     help="durable item price ($)")
     ap.add_argument("--life", type=_positive, required=True,
                     help="expected lifespan of the durable item (years)")
-    ap.add_argument("--uses-year", type=_positive, default=0,
+    ap.add_argument("--uses-year", type=_nonneg, default=0,
                     help="uses per year, for cost per use (default: skip)")
     ap.add_argument("--alt-price", type=_positive,
                     help="cheap alternative price ($)")
